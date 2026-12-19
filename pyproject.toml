@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "citeaudit-cli"
+version = "1.0.0"
+description = "Zero-dependency bibliography hallucination, retraction, and DOI metadata auditor CLI powered by CrossRef and OpenAlex."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "iloara", email = "support@iloara.com" }
+]
+keywords = [
+  "bibtex",
+  "citation",
+  "doi",
+  "crossref",
+  "openalex",
+  "hallucination",
+  "retraction",
+  "literature-review",
+  "academic",
+  "latex"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Text Processing :: Markup :: LaTeX"
+]
+dependencies = []
+
+[project.scripts]
+citeaudit = "citeaudit.cli:main"
+
+[project.urls]
+Homepage = "https://iloara.com/citeaudit"
+Repository = "https://github.com/iloara/citeaudit-cli"
+Issues = "https://github.com/iloara/citeaudit-cli/issues"
+
+[tool.setuptools]
+packages = ["citeaudit"]
